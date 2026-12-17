@@ -1,0 +1,7 @@
+- FROZEN CONTENT: never change any data, text label, number, formula or calculator from legacy/VetMentor.html. Only layout, colour, fonts, spacing, navigation and code structure may change.
+- Product decisions that stay: no tier badges on breeds; Diseases has only 'Symptom search' and 'Vaccination & treatment'; no 'Standards & tables' in Rations; no 'Reference library' in More.
+- After every prompt run 'npm run check' (once it exists) and it must pass. Never edit the check to make it pass.
+- Do only the current prompt. No extra features or libraries. Plain JavaScript and CSS, no framework. No TODOs, placeholders or mock data.
+- localStorage key 'vm2' and the shape of the saved state object stay; only OPTIONAL fields may be added.
+- Never put secret keys in the repo. Never insert user text into the page without escaping it.
+- After each prompt update docs/PROGRESS.md and end with: what changed, how I verify it in the browser, and the commit message.

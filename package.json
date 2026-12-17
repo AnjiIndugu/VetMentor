@@ -1,0 +1,23 @@
+{
+  "name": "legacy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "check:capture": "node scripts/check.mjs capture",
+    "check": "node scripts/check.mjs compare",
+    "build:netlify": "node scripts/build-netlify.mjs",
+    "build:vercel": "node scripts/build-vercel.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

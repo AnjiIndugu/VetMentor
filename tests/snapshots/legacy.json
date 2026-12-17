@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "data": {
+    "counts": {
+      "breeds": {
+        "Cattle": 77,
+        "Buffalo": 29,
+        "Goat": 53,
+        "Sheep": 65,
+        "Poultry": 50,
+        "Pig": 30,
+        "Horse": 30,
+        "Dog": 58,
+        "Cat": 28
+      },
+      "drugs": 291,
+      "diseases": 435,
+      "vaccinationRows": 116,
+      "feeds": {
+        "base": 37,
+        "extra": 86
+      },
+      "recipes": 28
+    },
+    "dataHash": "abd1585c098634e0855c9f675852688d7e43f384354ebd1c317c55c78a093b30"
+  },
+  "labels": {
+    "main": [
+      "Home",
+      "Breeds",
+      "Drugs",
+      "Rations",
+      "Breeding",
+      "Diseases",
+      "Community",
+      "More"
+    ],
+    "subtabs": {
+      "Home": [],
+      "Breeds": [
+        "Cattle",
+        "Buffalo",
+        "Goat",
+        "Sheep",
+        "Poultry",
+        "Pig",
+        "Horse",
+        "Dog",
+        "Cat"
+      ],
+      "Drugs": [
+        "Library",
+        "Dose helper",
+        "Interactions",
+        "Withdrawal"
+      ],
+      "Rations": [
+        "Formulate & test",
+        "Formulas",
+        "Lab tests",
+        "Feed database",
+        "PDF recipes"
+      ],
+      "Breeding": [
+        "Cross simulator",
+        "Formulas",
+        "My developed breeds",
+        "Inventory"
+      ],
+      "Diseases": [
+        "Symptom search",
+        "Vaccination & treatment"
+      ],
+      "Community": [
+        "Newest",
+        "Top voted",
+        "Unanswered"
+      ],
+      "More": [
+        "Quiz",
+        "Image quiz",
+        "Flashcards",
+        "Compare",
+        "Bookmarks & notes",
+        "Herd project",
+        "My inventory",
+        "Settings"
+      ]
+    }
+  },
+  "outputs": {
+    "autoBalance": {
+      "lactatingCow": {
+        "bodyWeightKg": 400,
+        "milkKgPerDay": 10,
+        "myFeeds": "1 Animal and requirement Cattle Buffalo Sheep Goat Horse Poultry Pig Dog Cat Stage / age group Lactating Dry cow Late pregnancy (last trimester) Calf / growing heifer Working bullock Breeding bull Body weight (kg) Milk (kg/day) Milk fat % Also in late pregnancy (last 2-3 months) 2 Ingredients (kg as-fed per day or per batch) All categories (137 feeds) Green roughages (23) Dry roughages (19) Energy concentrates (17) Unconventional energy (17) Plant proteins (21) Animal & NPN proteins (15) Fats & oils (6) Minerals & amino acids (19) Hybrid Napier Grass (Green) Para Grass (Green) Green Maize (Fodder) Green Sorghum / Jowar Green Lucerne / Alfalfa Green Berseem (Clover) Green Cowpea Subabul Green (Leucaena) Paddy (Rice) Straw Wheat Straw (Bhusa) Groundnut Haulms / Straw Yellow Maize Grain White Sorghum (Jowar) Bajra (Pearl Millet) Broken Rice Wheat Grain Ragi (Finger Millet) Deoiled Rice Bran (DORB) Rice Polishings Wheat Bran Cane Molasses Soybean Meal (Solvent Extr) Groundnut Cake (Expeller) Groundnut Cake (Solvent Extr) Gingelly (Sesame / Til) Cake Sunflower Cake (Dehulled) Cottonseed Cake (Decorticated) Mustard / Rapeseed Cake Fish Meal Meat Meal Tapioca Starch Waste (Thippi) Prosopis Pods (Vilayati Babul) Salseed Meal (Deoiled) Mango Seed Kernel Rubber Seed Cake Dried Poultry Droppings Vegetable Oil / Animal Fat Calcium carbonate / oyster shell Calcite powder / grit Ground limestone Steamed bone meal (BIS) Dicalcium phosphate (DCP) Defluorinated rock phosphate Tricalcium phosphate Soft rock phosphate Monosodium phosphate Phosphoric acid Mineral mixture Type I (BIS IS 1664) Mineral mixture Type II (BIS IS 1664) Common salt Fertilizer urea (CP equivalent 287%) Guinea Grass Dub Grass (Cynodon dactylon) Anjan Grass (Cenchrus ciliaris) Rhodes Grass Sudan Grass Ryegrass (Young Leafy) Green Oats Sugarcane Tops (Green) Sunnhemp (Green) Stylosanthes (S. hamata) Gliricidia Leaf Meal (Dry) Banyan Tree Leaves Mulberry / Khejri / Neem Leaves Sweet Potato Vines / Cassava Leaves Banana Stems / Leaves Maize Stover Jowar (Sorghum) Straw / Karbi Oat Straw Gram Straw / Bhusa Cotton Straw / Sunflower Straw Indigenous / Improved Grass Hay Jowar Hay / Oat Hay Lucerne / Alfalfa Hay Maize Silage Grass Silage Sugarcane Bagasse Coconut Pith (Coir Waste) Cocoa Pod Husk Palm Press Fibre (PPF) Gram Husk / Legume Pod Husks Rice Husk / Groundnut Shells Barley Grain Oats Grain Maize Gluten Feed Maize Gluten Meal (60%) Gram Waste / Chuni Tapioca / Cassava Chips Dried Sugar Beet Pulp Vilayati Babul (Prosopis juliflora) Pods Dehulled Tamarind Seed Tamarind Seed Hulls Babul Seed Powder (Acacia) Spent Anatto Seeds Spent Tea Waste Sunflower Heads (Seedless) Palm Oil Mill Effluent (POME) Palm Oil Sludge (POS) Dried Brewer's Grains DDGS (Maize Distillers Grains) Dried Citrus Pulp / Apple Pomace Full-Fat Soybean (Roasted) Linseed (Flax) Meal Coconut (Copra) Cake Safflower (Kardi) Cake Nigerseed Cake Ambadi Cake Guar Meal (Toasted) Karanj Cake (Deoiled) Mahua Seed Cake Castor Bean Meal (Detoxified) Neem Seed Cake (Water-Washed) Kapok (Silk Cottonseed) Cake Palm Kernel Cake (PKC) Water Hyacinth Meal Meat & Bone Meal (MBM) Blood Meal Silkworm Pupae Meal (Deoiled) Hydrolyzed Feather Meal Poultry Byproduct / Offal Meal Skim Milk Powder (Dried) Dried Whey Brewer's Yeast (Dried) Biuret (35% N) NDDB UMMB Lick Block NDDB Bypass Protein Feed Linseed / Mustard Oil Coconut Oil Fish / Menhaden Oil / Cod Liver Oil Calcium Salts of Fatty Acids (Megalac, EnerGII, Nutrijoule) Prilled Saturated Fatty Acids L-Lysine HCl (98%) DL-Methionine (99%) Methionine Hydroxy Analog (HMB / MHA) L-Threonine (98.5%) DL-Tryptophan Taurine Green roughages: DM 25%, CP 2.5%, TDN 14%, ME 0.49 Mcal, Ca 0.09%, P 0.04%. Ad libitum roughage Add Hybrid Napier Grass (Green) kg ✕ Wheat Straw (Bhusa) kg ✕ Yellow Maize Grain kg ✕ Groundnut Cake (Expeller) kg ✕ Wheat Bran kg ✕ Mineral mixture Type I (BIS IS 1664) kg ✕ Clear Start from a typical ration Load a PDF recipe ⚖ Auto-balance (my feeds) ⚖ Auto-balance (best mix) Finds the lowest-cost amounts that meet every requirement. “My feeds” keeps your ingredients (plus minerals); “best mix” may add other suitable feeds. 3 Calculation (method shown) Method: for each ingredient, nutrient supplied = kg fed × (% nutrient ÷ 100) using the as-fed values of the PDF feed table. DM = kg × DM%. Add all ingredients, then compare with the requirement. TDN → ME uses 1 kg TDN = 3.616 Mcal ME. Ingredient kg DM kg CP kg DCP g TDN kg Ca g P g Hybrid Napier Grass (Green) 14.39 3.598 0.36 172.7 1.943 13 5.8 Wheat Straw (Bhusa) 5.5 4.95 0.193 0 2.42 27.5 6.6 Yellow Maize Grain 0.54 0.481 0.049 40 0.458 0.1 1.5 Groundnut Cake (Expeller) 0.97 0.873 0.388 388 0.689 1.6 5.4 Wheat Bran 1.21 1.089 0.19 121 0.823 1.7 13.9 Mineral mixture Type I (BIS IS 1664) 0.01 0.008 0 0 0 1.5 0.8 TOTAL 22.62 10.998 1.179 721.6 6.333 45.3 34 Mix composition: CP 5.21% as-fed (10.72% of DM) · DCP 3.19% · TDN 28% (57.6% of DM) · EE 1.13% · CF 15.04% (30.93% of DM) · Ca 0.2% · P 0.15% · DM 48.6% 4 Test against requirement Interpolation: value = v1 + (W − W1)/(W2 − W1) × (v2 − v1) using table rows 400 kg and 400 kg: fraction = (400 − 400)/(400 − 400) = 0. Milk fat % is interpolated the same way between the 3-7% rows. Requirement (ICAR/Ranjhan 1998 tables): Maintenance row interpolated for 400 kg = DM 5.5 kg, DCP 250 g, TDN 3 kg, ME 10.8 Mcal, Ca/P 17/13 g. Milk: 10 kg × (4% fat → DCP 45 g, TDN 0.315 kg, ME 1.13 Mcal, Ca 2.7 g, P 2 g per kg). Total = maintenance + milk. Auto-balancer: cheapest ration that meets every requirement (per animal per day). Hybrid Napier Grass: 14.39 kg → 14.39 kg Wheat Straw: 5.5 kg → 5.5 kg Yellow Maize Grain: 0.54 kg → 0.54 kg Groundnut Cake: 0.97 kg → 0.97 kg Wheat Bran: 1.21 kg → 1.21 kg Mineral mixture Type I: 8 g → 8 g Cost (estimated prices) ₹148.22. Enter your own ₹/kg for exact cost. Result: this ration meets every requirement. Nutrient Supplied Required Status Dry matter (kg) 11 5.5 OK DCP (g) 721.64 700 OK TDN (kg) 6.33 6.15 OK ME (Mcal) = TDN × 3.616 22.9 22.1 OK Ca (g) 45.32 44 OK P (g) 33.97 33 OK DM 11 kg vs capacity 11 kg: within capacity. Roughage:concentrate target 2/3 : 1/3 of DM. 5 Balance helper How much of a feed supplies a shortfall: kg = shortfall ÷ (% nutrient ÷ 100). CP DCP TDN Ca P All categories (137 feeds) Green roughages (23) Dry roughages (19) Energy concentrates (17) Unconventional energy (17) Plant proteins (21) Animal & NPN proteins (15) Fats & oils (6) Minerals & amino acids (19) Hybrid Napier Grass (Green) Para Grass (Green) Green Maize (Fodder) Green Sorghum / Jowar Green Lucerne / Alfalfa Green Berseem (Clover) Green Cowpea Subabul Green (Leucaena) Paddy (Rice) Straw Wheat Straw (Bhusa) Groundnut Haulms / Straw Yellow Maize Grain White Sorghum (Jowar) Bajra (Pearl Millet) Broken Rice Wheat Grain Ragi (Finger Millet) Deoiled Rice Bran (DORB) Rice Polishings Wheat Bran Cane Molasses Soybean Meal (Solvent Extr) Groundnut Cake (Expeller) Groundnut Cake (Solvent Extr) Gingelly (Sesame / Til) Cake Sunflower Cake (Dehulled) Cottonseed Cake (Decorticated) Mustard / Rapeseed Cake Fish Meal Meat Meal Tapioca Starch Waste (Thippi) Prosopis Pods (Vilayati Babul) Salseed Meal (Deoiled) Mango Seed Kernel Rubber Seed Cake Dried Poultry Droppings Vegetable Oil / Animal Fat Calcium carbonate / oyster shell Calcite powder / grit Ground limestone Steamed bone meal (BIS) Dicalcium phosphate (DCP) Defluorinated rock phosphate Tricalcium phosphate Soft rock phosphate Monosodium phosphate Phosphoric acid Mineral mixture Type I (BIS IS 1664) Mineral mixture Type II (BIS IS 1664) Common salt Fertilizer urea (CP equivalent 287%) Guinea Grass Dub Grass (Cynodon dactylon) Anjan Grass (Cenchrus ciliaris) Rhodes Grass Sudan Grass Ryegrass (Young Leafy) Green Oats Sugarcane Tops (Green) Sunnhemp (Green) Stylosanthes (S. hamata) Gliricidia Leaf Meal (Dry) Banyan Tree Leaves Mulberry / Khejri / Neem Leaves Sweet Potato Vines / Cassava Leaves Banana Stems / Leaves Maize Stover Jowar (Sorghum) Straw / Karbi Oat Straw Gram Straw / Bhusa Cotton Straw / Sunflower Straw Indigenous / Improved Grass Hay Jowar Hay / Oat Hay Lucerne / Alfalfa Hay Maize Silage Grass Silage Sugarcane Bagasse Coconut Pith (Coir Waste) Cocoa Pod Husk Palm Press Fibre (PPF) Gram Husk / Legume Pod Husks Rice Husk / Groundnut Shells Barley Grain Oats Grain Maize Gluten Feed Maize Gluten Meal (60%) Gram Waste / Chuni Tapioca / Cassava Chips Dried Sugar Beet Pulp Vilayati Babul (Prosopis juliflora) Pods Dehulled Tamarind Seed Tamarind Seed Hulls Babul Seed Powder (Acacia) Spent Anatto Seeds Spent Tea Waste Sunflower Heads (Seedless) Palm Oil Mill Effluent (POME) Palm Oil Sludge (POS) Dried Brewer's Grains DDGS (Maize Distillers Grains) Dried Citrus Pulp / Apple Pomace Full-Fat Soybean (Roasted) Linseed (Flax) Meal Coconut (Copra) Cake Safflower (Kardi) Cake Nigerseed Cake Ambadi Cake Guar Meal (Toasted) Karanj Cake (Deoiled) Mahua Seed Cake Castor Bean Meal (Detoxified) Neem Seed Cake (Water-Washed) Kapok (Silk Cottonseed) Cake Palm Kernel Cake (PKC) Water Hyacinth Meal Meat & Bone Meal (MBM) Blood Meal Silkworm Pupae Meal (Deoiled) Hydrolyzed Feather Meal Poultry Byproduct / Offal Meal Skim Milk Powder (Dried) Dried Whey Brewer's Yeast (Dried) Biuret (35% N) NDDB UMMB Lick Block NDDB Bypass Protein Feed Linseed / Mustard Oil Coconut Oil Fish / Menhaden Oil / Cod Liver Oil Calcium Salts of Fatty Acids (Megalac, EnerGII, Nutrijoule) Prilled Saturated Fatty Acids L-Lysine HCl (98%) DL-Methionine (99%) Methionine Hydroxy Analog (HMB / MHA) L-Threonine (98.5%) DL-Tryptophan Taurine Green roughages: DM 25%, CP 2.5%, TDN 14%, ME 0.49 Mcal, Ca 0.09%, P 0.04%. Ad libitum roughage Enter a shortfall and pick a feed with that nutrient. 6 Pearson square (two-ingredient CP balancing) CP% of energy feed CP% of protein feed Target CP% 3 Calculation (method shown) Method: for each ingredient, nutrient supplied = kg fed × (% nutrient ÷ 100) using the as-fed values of the PDF feed table. DM = kg × DM%. Add all ingredients, then compare with the requirement. TDN → ME uses 1 kg TDN = 3.616 Mcal ME. Ingredient kg DM kg CP kg DCP g TDN kg Ca g P g Hybrid Napier Grass (Green) 14.39 3.598 0.36 172.7 1.943 13 5.8 Wheat Straw (Bhusa) 5.5 4.95 0.193 0 2.42 27.5 6.6 Yellow Maize Grain 0.54 0.481 0.049 40 0.458 0.1 1.5 Groundnut Cake (Expeller) 0.97 0.873 0.388 388 0.689 1.6 5.4 Wheat Bran 1.21 1.089 0.19 121 0.823 1.7 13.9 Mineral mixture Type I (BIS IS 1664) 0.01 0.008 0 0 0 1.5 0.8 TOTAL 22.62 10.998 1.179 721.6 6.333 45.3 34 Mix composition: CP 5.21% as-fed (10.72% of DM) · DCP 3.19% · TDN 28% (57.6% of DM) · EE 1.13% · CF 15.04% (30.93% of DM) · Ca 0.2% · P 0.15% · DM 48.6% 4 Test against requirement Interpolation: value = v1 + (W − W1)/(W2 − W1) × (v2 − v1) using table rows 400 kg and 400 kg: fraction = (400 − 400)/(400 − 400) = 0. Milk fat % is interpolated the same way between the 3-7% rows. Requirement (ICAR/Ranjhan 1998 tables): Maintenance row interpolated for 400 kg = DM 5.5 kg, DCP 250 g, TDN 3 kg, ME 10.8 Mcal, Ca/P 17/13 g. Milk: 10 kg × (4% fat → DCP 45 g, TDN 0.315 kg, ME 1.13 Mcal, Ca 2.7 g, P 2 g per kg). Total = maintenance + milk. Auto-balancer: cheapest ration that meets every requirement (per animal per day). Hybrid Napier Grass: 14.39 kg → 14.39 kg Wheat Straw: 5.5 kg → 5.5 kg Yellow Maize Grain: 0.54 kg → 0.54 kg Groundnut Cake: 0.97 kg → 0.97 kg Wheat Bran: 1.21 kg → 1.21 kg Mineral mixture Type I: 8 g → 8 g Cost (estimated prices) ₹148.22. Enter your own ₹/kg for exact cost. Result: this ration meets every requirement. Nutrient Supplied Required Status Dry matter (kg) 11 5.5 OK DCP (g) 721.64 700 OK TDN (kg) 6.33 6.15 OK ME (Mcal) = TDN × 3.616 22.9 22.1 OK Ca (g) 45.32 44 OK P (g) 33.97 33 OK DM 11 kg vs capacity 11 kg: within capacity. Roughage:concentrate target 2/3 : 1/3 of DM. 5 Balance helper How much of a feed supplies a shortfall: kg = shortfall ÷ (% nutrient ÷ 100). CP DCP TDN Ca P All categories (137 feeds) Green roughages (23) Dry roughages (19) Energy concentrates (17) Unconventional energy (17) Plant proteins (21) Animal & NPN proteins (15) Fats & oils (6) Minerals & amino acids (19) Hybrid Napier Grass (Green) Para Grass (Green) Green Maize (Fodder) Green Sorghum / Jowar Green Lucerne / Alfalfa Green Berseem (Clover) Green Cowpea Subabul Green (Leucaena) Paddy (Rice) Straw Wheat Straw (Bhusa) Groundnut Haulms / Straw Yellow Maize Grain White Sorghum (Jowar) Bajra (Pearl Millet) Broken Rice Wheat Grain Ragi (Finger Millet) Deoiled Rice Bran (DORB) Rice Polishings Wheat Bran Cane Molasses Soybean Meal (Solvent Extr) Groundnut Cake (Expeller) Groundnut Cake (Solvent Extr) Gingelly (Sesame / Til) Cake Sunflower Cake (Dehulled) Cottonseed Cake (Decorticated) Mustard / Rapeseed Cake Fish Meal Meat Meal Tapioca Starch Waste (Thippi) Prosopis Pods (Vilayati Babul) Salseed Meal (Deoiled) Mango Seed Kernel Rubber Seed Cake Dried Poultry Droppings Vegetable Oil / Animal Fat Calcium carbonate / oyster shell Calcite powder / grit Ground limestone Steamed bone meal (BIS) Dicalcium phosphate (DCP) Defluorinated rock phosphate Tricalcium phosphate Soft rock phosphate Monosodium phosphate Phosphoric acid Mineral mixture Type I (BIS IS 1664) Mineral mixture Type II (BIS IS 1664) Common salt Fertilizer urea (CP equivalent 287%) Guinea Grass Dub Grass (Cynodon dactylon) Anjan Grass (Cenchrus ciliaris) Rhodes Grass Sudan Grass Ryegrass (Young Leafy) Green Oats Sugarcane Tops (Green) Sunnhemp (Green) Stylosanthes (S. hamata) Gliricidia Leaf Meal (Dry) Banyan Tree Leaves Mulberry / Khejri / Neem Leaves Sweet Potato Vines / Cassava Leaves Banana Stems / Leaves Maize Stover Jowar (Sorghum) Straw / Karbi Oat Straw Gram Straw / Bhusa Cotton Straw / Sunflower Straw Indigenous / Improved Grass Hay Jowar Hay / Oat Hay Lucerne / Alfalfa Hay Maize Silage Grass Silage Sugarcane Bagasse Coconut Pith (Coir Waste) Cocoa Pod Husk Palm Press Fibre (PPF) Gram Husk / Legume Pod Husks Rice Husk / Groundnut Shells Barley Grain Oats Grain Maize Gluten Feed Maize Gluten Meal (60%) Gram Waste / Chuni Tapioca / Cassava Chips Dried Sugar Beet Pulp Vilayati Babul (Prosopis juliflora) Pods Dehulled Tamarind Seed Tamarind Seed Hulls Babul Seed Powder (Acacia) Spent Anatto Seeds Spent Tea Waste Sunflower Heads (Seedless) Palm Oil Mill Effluent (POME) Palm Oil Sludge (POS) Dried Brewer's Grains DDGS (Maize Distillers Grains) Dried Citrus Pulp / Apple Pomace Full-Fat Soybean (Roasted) Linseed (Flax) Meal Coconut (Copra) Cake Safflower (Kardi) Cake Nigerseed Cake Ambadi Cake Guar Meal (Toasted) Karanj Cake (Deoiled) Mahua Seed Cake Castor Bean Meal (Detoxified) Neem Seed Cake (Water-Washed) Kapok (Silk Cottonseed) Cake Palm Kernel Cake (PKC) Water Hyacinth Meal Meat & Bone Meal (MBM) Blood Meal Silkworm Pupae Meal (Deoiled) Hydrolyzed Feather Meal Poultry Byproduct / Offal Meal Skim Milk Powder (Dried) Dried Whey Brewer's Yeast (Dried) Biuret (35% N) NDDB UMMB Lick Block NDDB Bypass Protein Feed Linseed / Mustard Oil Coconut Oil Fish / Menhaden Oil / Cod Liver Oil Calcium Salts of Fatty Acids (Megalac, EnerGII, Nutrijoule) Prilled Saturated Fatty Acids L-Lysine HCl (98%) DL-Methionine (99%) Methionine Hydroxy Analog (HMB / MHA) L-Threonine (98.5%) DL-Tryptophan Taurine Green roughages: DM 25%, CP 2.5%, TDN 14%, ME 0.49 Mcal, Ca 0.09%, P 0.04%. Ad libitum roughage Enter a shortfall and pick a feed with that nutrient. 6 Pearson square (two-ingredient CP balancing) CP% of energy feed CP% of protein feed Target CP%",
+        "bestMix": "1 Animal and requirement Cattle Buffalo Sheep Goat Horse Poultry Pig Dog Cat Stage / age group Lactating Dry cow Late pregnancy (last trimester) Calf / growing heifer Working bullock Breeding bull Body weight (kg) Milk (kg/day) Milk fat % Also in late pregnancy (last 2-3 months) 2 Ingredients (kg as-fed per day or per batch) All categories (137 feeds) Green roughages (23) Dry roughages (19) Energy concentrates (17) Unconventional energy (17) Plant proteins (21) Animal & NPN proteins (15) Fats & oils (6) Minerals & amino acids (19) Hybrid Napier Grass (Green) Para Grass (Green) Green Maize (Fodder) Green Sorghum / Jowar Green Lucerne / Alfalfa Green Berseem (Clover) Green Cowpea Subabul Green (Leucaena) Paddy (Rice) Straw Wheat Straw (Bhusa) Groundnut Haulms / Straw Yellow Maize Grain White Sorghum (Jowar) Bajra (Pearl Millet) Broken Rice Wheat Grain Ragi (Finger Millet) Deoiled Rice Bran (DORB) Rice Polishings Wheat Bran Cane Molasses Soybean Meal (Solvent Extr) Groundnut Cake (Expeller) Groundnut Cake (Solvent Extr) Gingelly (Sesame / Til) Cake Sunflower Cake (Dehulled) Cottonseed Cake (Decorticated) Mustard / Rapeseed Cake Fish Meal Meat Meal Tapioca Starch Waste (Thippi) Prosopis Pods (Vilayati Babul) Salseed Meal (Deoiled) Mango Seed Kernel Rubber Seed Cake Dried Poultry Droppings Vegetable Oil / Animal Fat Calcium carbonate / oyster shell Calcite powder / grit Ground limestone Steamed bone meal (BIS) Dicalcium phosphate (DCP) Defluorinated rock phosphate Tricalcium phosphate Soft rock phosphate Monosodium phosphate Phosphoric acid Mineral mixture Type I (BIS IS 1664) Mineral mixture Type II (BIS IS 1664) Common salt Fertilizer urea (CP equivalent 287%) Guinea Grass Dub Grass (Cynodon dactylon) Anjan Grass (Cenchrus ciliaris) Rhodes Grass Sudan Grass Ryegrass (Young Leafy) Green Oats Sugarcane Tops (Green) Sunnhemp (Green) Stylosanthes (S. hamata) Gliricidia Leaf Meal (Dry) Banyan Tree Leaves Mulberry / Khejri / Neem Leaves Sweet Potato Vines / Cassava Leaves Banana Stems / Leaves Maize Stover Jowar (Sorghum) Straw / Karbi Oat Straw Gram Straw / Bhusa Cotton Straw / Sunflower Straw Indigenous / Improved Grass Hay Jowar Hay / Oat Hay Lucerne / Alfalfa Hay Maize Silage Grass Silage Sugarcane Bagasse Coconut Pith (Coir Waste) Cocoa Pod Husk Palm Press Fibre (PPF) Gram Husk / Legume Pod Husks Rice Husk / Groundnut Shells Barley Grain Oats Grain Maize Gluten Feed Maize Gluten Meal (60%) Gram Waste / Chuni Tapioca / Cassava Chips Dried Sugar Beet Pulp Vilayati Babul (Prosopis juliflora) Pods Dehulled Tamarind Seed Tamarind Seed Hulls Babul Seed Powder (Acacia) Spent Anatto Seeds Spent Tea Waste Sunflower Heads (Seedless) Palm Oil Mill Effluent (POME) Palm Oil Sludge (POS) Dried Brewer's Grains DDGS (Maize Distillers Grains) Dried Citrus Pulp / Apple Pomace Full-Fat Soybean (Roasted) Linseed (Flax) Meal Coconut (Copra) Cake Safflower (Kardi) Cake Nigerseed Cake Ambadi Cake Guar Meal (Toasted) Karanj Cake (Deoiled) Mahua Seed Cake Castor Bean Meal (Detoxified) Neem Seed Cake (Water-Washed) Kapok (Silk Cottonseed) Cake Palm Kernel Cake (PKC) Water Hyacinth Meal Meat & Bone Meal (MBM) Blood Meal Silkworm Pupae Meal (Deoiled) Hydrolyzed Feather Meal Poultry Byproduct / Offal Meal Skim Milk Powder (Dried) Dried Whey Brewer's Yeast (Dried) Biuret (35% N) NDDB UMMB Lick Block NDDB Bypass Protein Feed Linseed / Mustard Oil Coconut Oil Fish / Menhaden Oil / Cod Liver Oil Calcium Salts of Fatty Acids (Megalac, EnerGII, Nutrijoule) Prilled Saturated Fatty Acids L-Lysine HCl (98%) DL-Methionine (99%) Methionine Hydroxy Analog (HMB / MHA) L-Threonine (98.5%) DL-Tryptophan Taurine Green roughages: DM 25%, CP 2.5%, TDN 14%, ME 0.49 Mcal, Ca 0.09%, P 0.04%. Ad libitum roughage Add Wheat Straw (Bhusa) kg ✕ Yellow Maize Grain kg ✕ Wheat Bran kg ✕ Paddy (Rice) Straw kg ✕ Soybean Meal (Solvent Extr) kg ✕ Dicalcium phosphate (DCP) kg ✕ Clear Start from a typical ration Load a PDF recipe ⚖ Auto-balance (my feeds) ⚖ Auto-balance (best mix) Finds the lowest-cost amounts that meet every requirement. “My feeds” keeps your ingredients (plus minerals); “best mix” may add other suitable feeds. 3 Calculation (method shown) Method: for each ingredient, nutrient supplied = kg fed × (% nutrient ÷ 100) using the as-fed values of the PDF feed table. DM = kg × DM%. Add all ingredients, then compare with the requirement. TDN → ME uses 1 kg TDN = 3.616 Mcal ME. Ingredient kg DM kg CP kg DCP g TDN kg Ca g P g Wheat Straw (Bhusa) 5.5 4.95 0.193 0 2.42 27.5 6.6 Yellow Maize Grain 1.1 0.979 0.099 81.4 0.934 0.2 3.1 Wheat Bran 0 0.004 0.001 0.5 0.003 0 0.1 Paddy (Rice) Straw 4.08 3.672 0.143 0 1.795 20.4 4.9 Soybean Meal (Solvent Extr) 1.52 1.353 0.684 638.4 1.186 4.4 9.9 Dicalcium phosphate (DCP) 0.05 0.047 0 0 0 11.3 9.5 TOTAL 12.25 11.005 1.119 720.3 6.338 63.8 34 Mix composition: CP 9.13% as-fed (10.17% of DM) · DCP 5.88% · TDN 51.73% (57.6% of DM) · EE 1.29% · CF 28.5% (31.73% of DM) · Ca 0.521% · P 0.277% · DM 89.8% 4 Test against requirement Interpolation: value = v1 + (W − W1)/(W2 − W1) × (v2 − v1) using table rows 400 kg and 400 kg: fraction = (400 − 400)/(400 − 400) = 0. Milk fat % is interpolated the same way between the 3-7% rows. Requirement (ICAR/Ranjhan 1998 tables): Maintenance row interpolated for 400 kg = DM 5.5 kg, DCP 250 g, TDN 3 kg, ME 10.8 Mcal, Ca/P 17/13 g. Milk: 10 kg × (4% fat → DCP 45 g, TDN 0.315 kg, ME 1.13 Mcal, Ca 2.7 g, P 2 g per kg). Total = maintenance + milk. Auto-balancer: cheapest ration that meets every requirement (per animal per day). Hybrid Napier Grass: 14.39 kg → 0 g Wheat Straw: 5.5 kg → 5.5 kg Yellow Maize Grain: 0.54 kg → 1.1 kg Groundnut Cake: 0.97 kg → 0 g Wheat Bran: 1.21 kg → 5 g Mineral mixture Type I: 8 g → 0 g Paddy: 0 → 4.08 kg Soybean Meal: 0 → 1.52 kg Dicalcium phosphate: 0 → 48 g Cost (estimated prices) ₹134.45. Enter your own ₹/kg for exact cost. Result: this ration meets every requirement. Nutrient Supplied Required Status Dry matter (kg) 11.01 5.5 OK DCP (g) 720.29 700 OK TDN (kg) 6.34 6.15 OK ME (Mcal) = TDN × 3.616 22.92 22.1 OK Ca (g) 63.81 44 OK P (g) 33.99 33 OK DM 11.01 kg vs capacity 11 kg: within capacity. Roughage:concentrate target 2/3 : 1/3 of DM. 5 Balance helper How much of a feed supplies a shortfall: kg = shortfall ÷ (% nutrient ÷ 100). CP DCP TDN Ca P All categories (137 feeds) Green roughages (23) Dry roughages (19) Energy concentrates (17) Unconventional energy (17) Plant proteins (21) Animal & NPN proteins (15) Fats & oils (6) Minerals & amino acids (19) Hybrid Napier Grass (Green) Para Grass (Green) Green Maize (Fodder) Green Sorghum / Jowar Green Lucerne / Alfalfa Green Berseem (Clover) Green Cowpea Subabul Green (Leucaena) Paddy (Rice) Straw Wheat Straw (Bhusa) Groundnut Haulms / Straw Yellow Maize Grain White Sorghum (Jowar) Bajra (Pearl Millet) Broken Rice Wheat Grain Ragi (Finger Millet) Deoiled Rice Bran (DORB) Rice Polishings Wheat Bran Cane Molasses Soybean Meal (Solvent Extr) Groundnut Cake (Expeller) Groundnut Cake (Solvent Extr) Gingelly (Sesame / Til) Cake Sunflower Cake (Dehulled) Cottonseed Cake (Decorticated) Mustard / Rapeseed Cake Fish Meal Meat Meal Tapioca Starch Waste (Thippi) Prosopis Pods (Vilayati Babul) Salseed Meal (Deoiled) Mango Seed Kernel Rubber Seed Cake Dried Poultry Droppings Vegetable Oil / Animal Fat Calcium carbonate / oyster shell Calcite powder / grit Ground limestone Steamed bone meal (BIS) Dicalcium phosphate (DCP) Defluorinated rock phosphate Tricalcium phosphate Soft rock phosphate Monosodium phosphate Phosphoric acid Mineral mixture Type I (BIS IS 1664) Mineral mixture Type II (BIS IS 1664) Common salt Fertilizer urea (CP equivalent 287%) Guinea Grass Dub Grass (Cynodon dactylon) Anjan Grass (Cenchrus ciliaris) Rhodes Grass Sudan Grass Ryegrass (Young Leafy) Green Oats Sugarcane Tops (Green) Sunnhemp (Green) Stylosanthes (S. hamata) Gliricidia Leaf Meal (Dry) Banyan Tree Leaves Mulberry / Khejri / Neem Leaves Sweet Potato Vines / Cassava Leaves Banana Stems / Leaves Maize Stover Jowar (Sorghum) Straw / Karbi Oat Straw Gram Straw / Bhusa Cotton Straw / Sunflower Straw Indigenous / Improved Grass Hay Jowar Hay / Oat Hay Lucerne / Alfalfa Hay Maize Silage Grass Silage Sugarcane Bagasse Coconut Pith (Coir Waste) Cocoa Pod Husk Palm Press Fibre (PPF) Gram Husk / Legume Pod Husks Rice Husk / Groundnut Shells Barley Grain Oats Grain Maize Gluten Feed Maize Gluten Meal (60%) Gram Waste / Chuni Tapioca / Cassava Chips Dried Sugar Beet Pulp Vilayati Babul (Prosopis juliflora) Pods Dehulled Tamarind Seed Tamarind Seed Hulls Babul Seed Powder (Acacia) Spent Anatto Seeds Spent Tea Waste Sunflower Heads (Seedless) Palm Oil Mill Effluent (POME) Palm Oil Sludge (POS) Dried Brewer's Grains DDGS (Maize Distillers Grains) Dried Citrus Pulp / Apple Pomace Full-Fat Soybean (Roasted) Linseed (Flax) Meal Coconut (Copra) Cake Safflower (Kardi) Cake Nigerseed Cake Ambadi Cake Guar Meal (Toasted) Karanj Cake (Deoiled) Mahua Seed Cake Castor Bean Meal (Detoxified) Neem Seed Cake (Water-Washed) Kapok (Silk Cottonseed) Cake Palm Kernel Cake (PKC) Water Hyacinth Meal Meat & Bone Meal (MBM) Blood Meal Silkworm Pupae Meal (Deoiled) Hydrolyzed Feather Meal Poultry Byproduct / Offal Meal Skim Milk Powder (Dried) Dried Whey Brewer's Yeast (Dried) Biuret (35% N) NDDB UMMB Lick Block NDDB Bypass Protein Feed Linseed / Mustard Oil Coconut Oil Fish / Menhaden Oil / Cod Liver Oil Calcium Salts of Fatty Acids (Megalac, EnerGII, Nutrijoule) Prilled Saturated Fatty Acids L-Lysine HCl (98%) DL-Methionine (99%) Methionine Hydroxy Analog (HMB / MHA) L-Threonine (98.5%) DL-Tryptophan Taurine Green roughages: DM 25%, CP 2.5%, TDN 14%, ME 0.49 Mcal, Ca 0.09%, P 0.04%. Ad libitum roughage Enter a shortfall and pick a feed with that nutrient. 6 Pearson square (two-ingredient CP balancing) CP% of energy feed CP% of protein feed Target CP% 3 Calculation (method shown) Method: for each ingredient, nutrient supplied = kg fed × (% nutrient ÷ 100) using the as-fed values of the PDF feed table. DM = kg × DM%. Add all ingredients, then compare with the requirement. TDN → ME uses 1 kg TDN = 3.616 Mcal ME. Ingredient kg DM kg CP kg DCP g TDN kg Ca g P g Wheat Straw (Bhusa) 5.5 4.95 0.193 0 2.42 27.5 6.6 Yellow Maize Grain 1.1 0.979 0.099 81.4 0.934 0.2 3.1 Wheat Bran 0 0.004 0.001 0.5 0.003 0 0.1 Paddy (Rice) Straw 4.08 3.672 0.143 0 1.795 20.4 4.9 Soybean Meal (Solvent Extr) 1.52 1.353 0.684 638.4 1.186 4.4 9.9 Dicalcium phosphate (DCP) 0.05 0.047 0 0 0 11.3 9.5 TOTAL 12.25 11.005 1.119 720.3 6.338 63.8 34 Mix composition: CP 9.13% as-fed (10.17% of DM) · DCP 5.88% · TDN 51.73% (57.6% of DM) · EE 1.29% · CF 28.5% (31.73% of DM) · Ca 0.521% · P 0.277% · DM 89.8% 4 Test against requirement Interpolation: value = v1 + (W − W1)/(W2 − W1) × (v2 − v1) using table rows 400 kg and 400 kg: fraction = (400 − 400)/(400 − 400) = 0. Milk fat % is interpolated the same way between the 3-7% rows. Requirement (ICAR/Ranjhan 1998 tables): Maintenance row interpolated for 400 kg = DM 5.5 kg, DCP 250 g, TDN 3 kg, ME 10.8 Mcal, Ca/P 17/13 g. Milk: 10 kg × (4% fat → DCP 45 g, TDN 0.315 kg, ME 1.13 Mcal, Ca 2.7 g, P 2 g per kg). Total = maintenance + milk. Auto-balancer: cheapest ration that meets every requirement (per animal per day). Hybrid Napier Grass: 14.39 kg → 0 g Wheat Straw: 5.5 kg → 5.5 kg Yellow Maize Grain: 0.54 kg → 1.1 kg Groundnut Cake: 0.97 kg → 0 g Wheat Bran: 1.21 kg → 5 g Mineral mixture Type I: 8 g → 0 g Paddy: 0 → 4.08 kg Soybean Meal: 0 → 1.52 kg Dicalcium phosphate: 0 → 48 g Cost (estimated prices) ₹134.45. Enter your own ₹/kg for exact cost. Result: this ration meets every requirement. Nutrient Supplied Required Status Dry matter (kg) 11.01 5.5 OK DCP (g) 720.29 700 OK TDN (kg) 6.34 6.15 OK ME (Mcal) = TDN × 3.616 22.92 22.1 OK Ca (g) 63.81 44 OK P (g) 33.99 33 OK DM 11.01 kg vs capacity 11 kg: within capacity. Roughage:concentrate target 2/3 : 1/3 of DM. 5 Balance helper How much of a feed supplies a shortfall: kg = shortfall ÷ (% nutrient ÷ 100). CP DCP TDN Ca P All categories (137 feeds) Green roughages (23) Dry roughages (19) Energy concentrates (17) Unconventional energy (17) Plant proteins (21) Animal & NPN proteins (15) Fats & oils (6) Minerals & amino acids (19) Hybrid Napier Grass (Green) Para Grass (Green) Green Maize (Fodder) Green Sorghum / Jowar Green Lucerne / Alfalfa Green Berseem (Clover) Green Cowpea Subabul Green (Leucaena) Paddy (Rice) Straw Wheat Straw (Bhusa) Groundnut Haulms / Straw Yellow Maize Grain White Sorghum (Jowar) Bajra (Pearl Millet) Broken Rice Wheat Grain Ragi (Finger Millet) Deoiled Rice Bran (DORB) Rice Polishings Wheat Bran Cane Molasses Soybean Meal (Solvent Extr) Groundnut Cake (Expeller) Groundnut Cake (Solvent Extr) Gingelly (Sesame / Til) Cake Sunflower Cake (Dehulled) Cottonseed Cake (Decorticated) Mustard / Rapeseed Cake Fish Meal Meat Meal Tapioca Starch Waste (Thippi) Prosopis Pods (Vilayati Babul) Salseed Meal (Deoiled) Mango Seed Kernel Rubber Seed Cake Dried Poultry Droppings Vegetable Oil / Animal Fat Calcium carbonate / oyster shell Calcite powder / grit Ground limestone Steamed bone meal (BIS) Dicalcium phosphate (DCP) Defluorinated rock phosphate Tricalcium phosphate Soft rock phosphate Monosodium phosphate Phosphoric acid Mineral mixture Type I (BIS IS 1664) Mineral mixture Type II (BIS IS 1664) Common salt Fertilizer urea (CP equivalent 287%) Guinea Grass Dub Grass (Cynodon dactylon) Anjan Grass (Cenchrus ciliaris) Rhodes Grass Sudan Grass Ryegrass (Young Leafy) Green Oats Sugarcane Tops (Green) Sunnhemp (Green) Stylosanthes (S. hamata) Gliricidia Leaf Meal (Dry) Banyan Tree Leaves Mulberry / Khejri / Neem Leaves Sweet Potato Vines / Cassava Leaves Banana Stems / Leaves Maize Stover Jowar (Sorghum) Straw / Karbi Oat Straw Gram Straw / Bhusa Cotton Straw / Sunflower Straw Indigenous / Improved Grass Hay Jowar Hay / Oat Hay Lucerne / Alfalfa Hay Maize Silage Grass Silage Sugarcane Bagasse Coconut Pith (Coir Waste) Cocoa Pod Husk Palm Press Fibre (PPF) Gram Husk / Legume Pod Husks Rice Husk / Groundnut Shells Barley Grain Oats Grain Maize Gluten Feed Maize Gluten Meal (60%) Gram Waste / Chuni Tapioca / Cassava Chips Dried Sugar Beet Pulp Vilayati Babul (Prosopis juliflora) Pods Dehulled Tamarind Seed Tamarind Seed Hulls Babul Seed Powder (Acacia) Spent Anatto Seeds Spent Tea Waste Sunflower Heads (Seedless) Palm Oil Mill Effluent (POME) Palm Oil Sludge (POS) Dried Brewer's Grains DDGS (Maize Distillers Grains) Dried Citrus Pulp / Apple Pomace Full-Fat Soybean (Roasted) Linseed (Flax) Meal Coconut (Copra) Cake Safflower (Kardi) Cake Nigerseed Cake Ambadi Cake Guar Meal (Toasted) Karanj Cake (Deoiled) Mahua Seed Cake Castor Bean Meal (Detoxified) Neem Seed Cake (Water-Washed) Kapok (Silk Cottonseed) Cake Palm Kernel Cake (PKC) Water Hyacinth Meal Meat & Bone Meal (MBM) Blood Meal Silkworm Pupae Meal (Deoiled) Hydrolyzed Feather Meal Poultry Byproduct / Offal Meal Skim Milk Powder (Dried) Dried Whey Brewer's Yeast (Dried) Biuret (35% N) NDDB UMMB Lick Block NDDB Bypass Protein Feed Linseed / Mustard Oil Coconut Oil Fish / Menhaden Oil / Cod Liver Oil Calcium Salts of Fatty Acids (Megalac, EnerGII, Nutrijoule) Prilled Saturated Fatty Acids L-Lysine HCl (98%) DL-Methionine (99%) Methionine Hydroxy Analog (HMB / MHA) L-Threonine (98.5%) DL-Tryptophan Taurine Green roughages: DM 25%, CP 2.5%, TDN 14%, ME 0.49 Mcal, Ca 0.09%, P 0.04%. Ad libitum roughage Enter a shortfall and pick a feed with that nutrient. 6 Pearson square (two-ingredient CP balancing) CP% of energy feed CP% of protein feed Target CP%"
+      }
+    },
+    "typicalRationChecks": {
+      "Cattle": {
+        "rows": [
+          [
+            "Dry matter (kg)",
+            "9.78",
+            "5.3",
+            "OK"
+          ],
+          [
+            "DCP (g)",
+            "938.2",
+            "602",
+            "High"
+          ],
+          [
+            "TDN (kg)",
+            "6.81",
+            "5.4",
+            "OK"
+          ],
+          [
+            "ME (Mcal) = TDN × 3.616",
+            "24.63",
+            "19.28",
+            "OK"
+          ],
+          [
+            "Ca (g)",
+            "75.66",
+            "37.4",
+            "OK"
+          ],
+          [
+            "P (g)",
+            "47.69",
+            "28.2",
+            "OK"
+          ]
+        ],
+        "ok": 5,
+        "n": 6,
+        "items": "Hybrid Napier Grass (Green) 12 kg, Wheat Straw (Bhusa) 1.5 kg, Yellow Maize Grain 3.3 kg, Groundnut Cake (Expeller) 1 kg, Wheat Bran 1.5 kg, Mineral mixture Type I (BIS IS 1664) 0.1 kg, Ground limestone 0.1 kg, Common salt 0.05 kg",
+        "steps": [
+          "<b>Interpolation:</b> value = v1 + (W − W1)/(W2 − W1) × (v2 − v1) using table rows 350 kg and 400 kg: fraction = (380 − 350)/(400 − 350) = 0.6. Milk fat % is interpolated the same way between the 3-7% rows.",
+          "<b>Requirement (ICAR/Ranjhan 1998 tables):</b> Maintenance row interpolated for 380 kg = DM 5.3 kg, DCP 242 g, TDN 2.88 kg, ME 10.24 Mcal, Ca/P 15.8/12.2 g.<br>Milk: 8 kg × (4% fat → DCP 45 g, TDN 0.315 kg, ME 1.13 Mcal, Ca 2.7 g, P 2 g per kg).<br>Total = maintenance + milk."
+        ]
+      },
+      "Buffalo": {
+        "rows": [
+          [
+            "Dry matter (kg)",
+            "9.83",
+            "6.5",
+            "OK"
+          ],
+          [
+            "DCP (g)",
+            "830.4",
+            "660",
+            "OK"
+          ],
+          [
+            "TDN (kg)",
+            "6.57",
+            "6.22",
+            "OK"
+          ],
+          [
+            "ME (Mcal) = TDN × 3.616",
+            "23.74",
+            "22.24",
+            "OK"
+          ],
+          [
+            "Ca (g)",
+            "44.5",
+            "41.6",
+            "OK"
+          ],
+          [
+            "P (g)",
+            "46.01",
+            "31",
+            "OK"
+          ]
+        ],
+        "ok": 6,
+        "n": 6,
+        "items": "Hybrid Napier Grass (Green) 14 kg, Wheat Straw (Bhusa) 2 kg, Yellow Maize Grain 2.6 kg, Groundnut Cake (Expeller) 0.8 kg, Wheat Bran 1.5 kg, Mineral mixture Type I (BIS IS 1664) 0.1 kg, Common salt 0.05 kg",
+        "steps": [
+          "<b>Interpolation:</b> value = v1 + (W − W1)/(W2 − W1) × (v2 − v1) using table rows 500 kg and 500 kg: fraction = (500 − 500)/(500 − 500) = 0. Milk fat % is interpolated the same way between the 3-7% rows.",
+          "<b>Requirement (ICAR/Ranjhan 1998 tables):</b> Maintenance row interpolated for 500 kg = DM 6.5 kg, DCP 300 g, TDN 3.7 kg, ME 13.2 Mcal, Ca/P 20/15 g.<br>Milk: 8 kg × (4% fat → DCP 45 g, TDN 0.315 kg, ME 1.13 Mcal, Ca 2.7 g, P 2 g per kg).<br>Total = maintenance + milk."
+        ]
+      },
+      "Goat": {
+        "rows": [
+          [
+            "Dry matter (kg)",
+            "1.09",
+            "1.04",
+            "OK"
+          ],
+          [
+            "DCP (g)",
+            "54.3",
+            "48",
+            "OK"
+          ],
+          [
+            "TDN (g)",
+            "632.65",
+            "500",
+            "OK"
+          ],
+          [
+            "Ca (g)",
+            "8.88",
+            "2.3",
+            "OK"
+          ],
+          [
+            "P (g)",
+            "2.93",
+            "1.5",
+            "OK"
+          ]
+        ],
+        "ok": 5,
+        "n": 5,
+        "items": "Subabul Green (Leucaena) 0.6 kg, Wheat Straw (Bhusa) 0.8 kg, Yellow Maize Grain 0.15 kg, Groundnut Cake (Expeller) 0.03 kg, Mineral mixture Type I (BIS IS 1664) 0.01 kg",
+        "steps": [
+          "<b>Requirement (ICAR 1998, Goat 40 kg, Maintenance; nearest table weight to 40 kg):</b> DMI 1.04 kg, DCP 48 g, TDN 500 g, Ca/P 2.3/1.5 g."
+        ]
+      },
+      "Sheep": {
+        "rows": [
+          [
+            "Dry matter (kg)",
+            "0.98",
+            "0.96",
+            "OK"
+          ],
+          [
+            "DCP (g)",
+            "52.08",
+            "48",
+            "OK"
+          ],
+          [
+            "TDN (g)",
+            "563.18",
+            "434",
+            "OK"
+          ],
+          [
+            "Ca (g)",
+            "8.37",
+            "1.9",
+            "OK"
+          ],
+          [
+            "P (g)",
+            "2.72",
+            "1.3",
+            "OK"
+          ]
+        ],
+        "ok": 5,
+        "n": 5,
+        "items": "Subabul Green (Leucaena) 0.6 kg, Wheat Straw (Bhusa) 0.7 kg, Yellow Maize Grain 0.12 kg, Groundnut Cake (Expeller) 0.03 kg, Mineral mixture Type I (BIS IS 1664) 0.01 kg",
+        "steps": [
+          "<b>Requirement (ICAR 1998, Sheep 40 kg, Maintenance; nearest table weight to 40 kg):</b> DMI 0.964 kg, DCP 48 g, TDN 434 g, Ca/P 1.9/1.3 g."
+        ]
+      },
+      "Poultry": {
+        "rows": [
+          [
+            "CP % (min)",
+            "24.32",
+            "23",
+            "OK"
+          ],
+          [
+            "ME kcal/kg (min)",
+            "2809.47",
+            "2800",
+            "OK"
+          ],
+          [
+            "Crude fibre % (max)",
+            "4.28",
+            "6",
+            "OK"
+          ],
+          [
+            "Calcium % (min)",
+            "1.21",
+            "1.2",
+            "OK"
+          ],
+          [
+            "Total P % (avail. P min 0.5)",
+            "0.66",
+            "0.5",
+            "OK"
+          ]
+        ],
+        "ok": 5,
+        "n": 5,
+        "items": "Yellow Maize Grain 0.057 kg, Soybean Meal (Solvent Extr) 0.03 kg, Fish Meal 0.008 kg, Groundnut Cake (Solvent Extr) 0.01 kg, Ground limestone 0.0022 kg, Dicalcium phosphate (DCP) 0.0005 kg",
+        "steps": [
+          "<b>Requirement (BIS IS 1374:1992, Broiler Starter (0–5 wk)):</b> CP ≥ 23.0%, ME ≥ 2,800 kcal/kg, CF ≤ 6.0%, Ca ≥ 1.2%, available P ≥ 0.5%. Mix % computed per kg as-fed."
+        ]
+      },
+      "Pig": {
+        "rows": [
+          [
+            "CP %",
+            "15.29",
+            "15",
+            "OK"
+          ],
+          [
+            "ME kcal/kg",
+            "3270.03",
+            "3260",
+            "OK"
+          ],
+          [
+            "Calcium %",
+            "0.64",
+            "0.6",
+            "OK"
+          ],
+          [
+            "Total P %",
+            "0.54",
+            "0.23",
+            "OK"
+          ]
+        ],
+        "ok": 4,
+        "n": 4,
+        "items": "Yellow Maize Grain 0.9384 kg, Groundnut Cake (Expeller) 0.1251 kg, Soybean Meal (Solvent Extr) 0.0938 kg, Fish Meal 0.0509 kg, Vegetable Oil / Animal Fat 0.0547 kg, Mineral mixture Type I (BIS IS 1664) 0.0196 kg, Ground limestone 0.0063 kg, Common salt 0.0063 kg",
+        "steps": [
+          "<b>Requirement (NRC 1988, NRC 20–50 kg):</b> CP 15%, ME 3260 kcal/kg, Ca 0.6%, avail. P 0.23%, lysine 0.75%."
+        ]
+      },
+      "Horse": {
+        "rows": [
+          [
+            "DE (Mcal) = TDN × 4.409",
+            "18.12",
+            "16.4",
+            "OK"
+          ],
+          [
+            "CP (g)",
+            "749.2",
+            "656",
+            "OK"
+          ],
+          [
+            "Ca (g)",
+            "33.15",
+            "20",
+            "OK"
+          ],
+          [
+            "P (g)",
+            "21.01",
+            "14",
+            "OK"
+          ]
+        ],
+        "ok": 4,
+        "n": 4,
+        "items": "Green Lucerne / Alfalfa 6 kg, Yellow Maize Grain 2.2 kg, Wheat Bran 0.6 kg, Wheat Straw (Bhusa) 2 kg, Soybean Meal (Solvent Extr) 0.3 kg",
+        "steps": [
+          "<b>Requirement (NRC 1989, 500 kg, Mature Maintenance (500 kg)):</b> DE 16.4 Mcal, CP 656  g (8.0%), Lys 23 g, Ca/P 20 / 14 g. DE from TDN = TDN × 4.409."
+        ]
+      },
+      "Dog": {
+        "rows": [
+          [
+            "ME (kcal/day)",
+            "1279",
+            "1248.38",
+            "OK"
+          ],
+          [
+            "CP % of DM",
+            "19.64",
+            "18",
+            "OK"
+          ],
+          [
+            "Fat % of DM",
+            "10.2",
+            "5",
+            "OK"
+          ],
+          [
+            "Ca % of DM",
+            "0.79",
+            "0.6",
+            "OK"
+          ],
+          [
+            "P % of DM",
+            "0.76",
+            "0.5",
+            "OK"
+          ],
+          [
+            "Ca % of DM (max 1.8)",
+            "0.79",
+            "1.8",
+            "OK"
+          ]
+        ],
+        "ok": 6,
+        "n": 6,
+        "items": "Meat Meal 0.03 kg, Soybean Meal (Solvent Extr) 0.08 kg, Broken Rice 0.27 kg, Vegetable Oil / Animal Fat 0.03 kg",
+        "steps": [
+          "<b>Requirement (AAFCO, dry matter basis):</b> CP ≥ 18%, fat ≥ 5%, Ca 0.6%, P 0.5%. Energy (dog, adult maintenance): 132 × W^0.75 (compendium value) = 1248 kcal ME/day (W = 20 kg)."
+        ]
+      },
+      "Cat": {
+        "rows": [
+          [
+            "ME (kcal/day)",
+            "255",
+            "253.15",
+            "OK"
+          ],
+          [
+            "CP % of DM",
+            "31.17",
+            "26",
+            "OK"
+          ],
+          [
+            "Fat % of DM",
+            "12.29",
+            "9",
+            "OK"
+          ],
+          [
+            "Ca % of DM",
+            "4.14",
+            "0.6",
+            "OK"
+          ],
+          [
+            "P % of DM",
+            "2.34",
+            "0.5",
+            "OK"
+          ]
+        ],
+        "ok": 5,
+        "n": 5,
+        "items": "Meat Meal 0.03 kg, Fish Meal 0.02 kg, Broken Rice 0.03 kg, Vegetable Oil / Animal Fat 0.006 kg",
+        "steps": [
+          "<b>Requirement (AAFCO, dry matter basis):</b> CP ≥ 26%, fat ≥ 9%, Ca 0.6%, P 0.5%. Energy (cat, adult maintenance): 100 × W^0.67 × 1 (approximate factor) = 253 kcal ME/day (W = 4 kg)."
+        ]
+      }
+    },
+    "pearsonSquare": "Step 1: draw square: energy feed 9 (left top), protein feed 40 (left bottom), target 18 in the centre. Step 2: subtract diagonally: parts of energy feed = 40 − 18 = 22; parts of protein feed = 18 − 9 = 9. Step 3: total parts = 31. Energy feed = 71%, protein feed = 29% (per 100 kg: 71 kg + 29 kg).",
+    "doseHelper": [
+      {
+        "drug": "Meloxicam",
+        "species": "Dog",
+        "weightKg": 20,
+        "concentrationMgPerMl": 5,
+        "result": "Step 1 – Formulary dose text (all species): Dog 0.2 mg/kg then 0.1 mg/kg PO/SC q24h; Cat 0.05-0.3 mg/kg SC once (low PO dose only); Cattle 0.5 mg/kg SC/IV once; Horse 0.6 mg/kg PO q24h; Pig 0.4 mg/kg IM Step 2 – Dog segment: Dog 0.2 mg/kg then 0.1 mg/kg PO/SC q24h Step 3 – Calculate: 0.2 mg/kg × 20 kg = 4 mg Volume at 5 mg/mL = 0.8 mL Interactions / contraindications: Avoid in renal/hepatic disease, dehydration, GI ulcer, with steroids/other NSAIDs; repeated cat use: renal failure Withdrawal: Cattle: label (approx. 15 d meat, milk per label)"
+      },
+      {
+        "drug": "Carprofen",
+        "species": "Dog",
+        "weightKg": 20,
+        "concentrationMgPerMl": 5,
+        "result": "Step 1 – Formulary dose text (all species): Dog 4.4 mg/kg/day PO/SC (or 2.2 mg/kg q12h); Cat single 4 mg/kg SC only Step 2 – Dog segment: Dog 4.4 mg/kg/day PO/SC (or 2.2 mg/kg q12h) Step 3 – Calculate: 4.4 mg/kg × 20 kg = 88 mg Volume at 5 mg/mL = 17.6 mL Interactions / contraindications: Liver enzymes; avoid with steroids, NSAIDs, nephrotoxins Withdrawal: Not for food animals (no withdrawal defined)"
+      }
+    ],
+    "breedingCross": {
+      "species": "Cattle",
+      "parents": [
+        "Sahiwal",
+        "Gir"
+      ],
+      "result": "Step 1 · Cytogenetic compatibility Both parents are Cattle: 2n = 60 × 2n = 60 (from the Genetics guide: cattle 60, river buffalo 50, swamp 48, goat 60, sheep 54, pig 38, horse 64, chicken 78). Same diploid number, so chromosomes can pair normally in meiosis and fertile offspring are expected. Check: do not keep a heifer born twin to a bull as breeder (freemartin). Screen AI bulls for Robertsonian translocations. Step 2 · Parent traits Trait Parent A: Sahiwal Parent B: Gir Mid-parent (A+B)/2 Milk yield (kg/lactation) 3175 2050 2612.5 Peak yield (kg/d) 12 9 10.5 Lactation length (d) 300 292.5 296.25 Milk fat % 4.75 4.65 4.7 SNF % 8.85 8.8 8.82 Milk protein % 3.4 3.4 3.4 Age at first calving (mo) 38 47.5 42.75 Calving interval (d) 450 515 482.5 Male wt (kg) 475 545 510 Female wt (kg) 375 395 385 Height at withers (cm) 127.5 130 128.75 Step 3 · Formulas and process (from the Genetics guide) F1 (A × B): Expected = (½A + ½B) × (1 + HI); captures 100% individual heterosis. Lower-is-better traits improve by (1 − H). F2 (F1 × F1): heterosis drops to 50% of F1: (½A + ½B) × (1 + 0.5·HI). F3 (F2 × F2): inter-se mating keeps about 50% heterosis (F2 equilibrium) and extra variation. Inbreeding: Ne = 4NmNf/(Nm+Nf) = 4×10×100/(10+100) = 36.4; ΔF = 1/(8Nm)+1/(8Nf) = 1.375% per generation; F(F1)=0, F(F2)=1.375%, F(F3)=2.731%. Inbreeding depression applied = F × 10 × assumed % loss per 10% F. Selection: R = i · h² · σP with i = 1, σP = CV × mean (h² and CV assumed by trait class). Assumed typical heterosis (%): production 5, growth 3, fertility 6, efficiency 3, size 2, quality 0 (the guide gives the formulas but not the values; edit the multiplier above). Step 4 · All generations up to F3 Breed composition: F1, F2, F3 = ½ Sahiwal + ½ Gir. Retained heterosis F1 100%, F2 50%, F3 50%. Trait Parent A Parent B F1 F2 F3 F3 after selection Milk yield (kg/lactation) 3175 2050 2743.13 2663.08 2648.56 2747.88 Peak yield (kg/d) 12 9 11.03 10.7 10.64 11.04 Lactation length (d) 300 292.5 311.06 301.99 300.34 311.6 Milk fat % 4.75 4.65 4.7 4.7 4.7 4.89 SNF % 8.85 8.8 8.82 8.82 8.82 9.18 Milk protein % 3.4 3.4 3.4 3.4 3.4 3.54 Age at first calving (mo) 38 47.5 40.18 41.75 42.03 41.4 Calving interval (d) 450 515 453.55 471.24 474.42 467.3 Male wt (kg) 475 545 525.3 515.87 514.12 534.68 Female wt (kg) 375 395 396.55 389.43 388.11 403.63 Height at withers (cm) 127.5 130 131.32 129.86 129.68 133.57 Worked calculation for every trait Heterosis % check for F1 (formula H% = (F1 − mid)/mid × 100): Milk yield (kg/lactation) 5% · Peak yield (kg/d) 5% · Lactation length (d) 5% · Milk fat % 0% Step 5 · Which breeding system works best? Method: index = average over goal traits of 100 × (1 + direction × (value − mid-parent)/mid-parent); mid-parent = 100. Then adaptation adjustment: tropical environment penalises more than 62.5% exotic inheritance (the guide keeps exotic blood at 50-62.5%). Final = index + adjustment. System Index Exotic fraction Adaptation adj. Final score Notes ★ Pure Parent A 104.2 0 0 104.2 baseline Backcross to A 103.7 0 0 103.7 (A × AB): 50% HI, keeps maternal heterosis F1 (A × B) 103.2 0 0 103.2 100% heterosis; uniform; needs pure parents every time 2-breed rotation 102.1 0 0 102.1 67% retained heterosis at equilibrium F2 (F1 × F1) 101.2 0 0 101.2 heterosis halves; segregation Composite (synthetic) 50:50 101.2 0 0 101.2 retained = 1 − Σpi² = 50%, stable once fixed F3 (F2 × F2) 100.9 0 0 100.9 heterosis stays 50%; more inbreeding Backcross to B 99.5 0 0 99.5 (B × AB): 50% HI Pure Parent B 95.8 0 0 95.8 baseline Show the calculation behind each system’s index Best option: Pure Parent A (score 104.2). No heterosis, but no need to maintain a second breed. Annual gain if selected (breeder’s equation): R = i·h²·σP; e.g. Milk yield (kg/lactation) 99.32 per generation, Peak yield (kg/d) 0.4 per generation, Lactation length (d) 11.26 per generation. Keep ΔF below 1% per generation: current 1.38% (too high, use more males). Guide warning: avoid unplanned F2 inter-se mating without a plan; prefer a structured terminal cross, rotation, or composite. Step 6 · All recorded traits of both parents Quantitative traits follow the F1–F3 predictions above. Qualitative traits (colour, horns, ear, hump…) follow Mendelian rules: F1 shows the dominant or intermediate form; F2 segregates 3:1 (complete dominance) or 1:2:1 (incomplete dominance); F3 segregates further. Trait Parent A Parent B Common / Local Names Montgomery, Lola, Lambi Bar, Teli, Multani Bhodali, Desan, Gujarati, Kathiawari, Sorthi, Surati Classification Category (per PDF) Indian Milch (Dairy) Indian Milch (Dairy) Tier (per PDF) Tier-1 Tier-1 Breed Category Indigenous (Zebu) Indigenous (Zebu) Origin / Home Tract Montgomery (Sahiwal) district, Punjab (Pakistan); now Punjab, Haryana, Rajasthan, UP, MP (India) Gir hills & Kathiawar, Gujarat (Junagadh, Amreli, Bhavnagar, Rajkot); also Rajasthan, Maharashtra Agro-climatic Zone Hot semi-arid, sub-tropical NW plains Hot semi-arid tropical, W India Primary Utility / Production Milk (dairy) Milk (dairy) Coat Colour Reddish dun to deep red-brown; white flecks on neck/dewlap and udder Spotted red and white / chocolate-brown with white patches; red-yellow-white mottled Head & Facial Profile Broad, short, flat forehead; slight bulge between horns Prominent bulging convex forehead ('domed'), long face Horns Short, thick, stumpy, emerge laterally Curved backward and spiral (half-moon), horn tips up Ear Shape Medium, drooping, pendulous Long, pendulous, leaf-like, folded, curled tips Hump Large, firm, fleshy (thoracic) Large, rounded, prominent Dewlap Heavy, loose, pendulous, folds to navel Large, loose, pendulous Body Shape & Other Identification Massive, heavy fore-quarter, loose skin, long body Medium-large, strong, well-built, large udder Avg Lactation Milk Yield (kg) ~2,300 (1,350-5,000) ~1,590 (1,100-3,000) Peak Yield (kg/day) 10-14 8-10 Lactation Length (days) ~300 ~285-300 Milk Fat (%) 4.5-5.0 4.5-4.8 SNF (%) 8.7-9.0 8.6-9.0 Milk Protein (%) 3.3-3.5 3.3-3.5 Meat / Carcass / Draught Performance & Special Traits Best Indian zebu dairy breed; basis of Frieswal; steers modest draught Foundation of Brazilian Gir Leiteiro; tick/ disease resistant; A2 milk popular Age at Puberty Heifers ~28-36 mo; bulls ~24-30 mo (group typical) Heifers ~28-36 mo; bulls ~24-30 mo (group typical) Age at First Calving 36-40 mo (best herds ~32 mo) 45-50 mo Gestation Length ~280-285 days ~280-285 days Calving Interval ~430-470 d ~515 d Twinning Rate Single calf; twinning <1% Single calf; twinning <1% Breeding / Oestrous Cycle Polyoestrus; cycle ~21 d (18-24); oestrus 12-18 h (silent heat common in zebu); AI ~12 h after onset Polyoestrus; cycle ~21 d (18-24); oestrus 12-18 h (silent heat common in zebu); AI ~12 h after onset Height at Withers ~120-135 cm (F) ~130 cm (F) Adult Body Wt - Male (kg) 450-500 ~545 Adult Body Wt - Female (kg) 350-400 ~385 (310-480) Environmental Adaptability & Climate Resilience Thrives at 35-45 C; among the most heat-tolerant dairy breeds; adapted to semi-arid NW India Adapted to hot, dry, semi-arid Kathiawar; tolerates heat stress and erratic rainfall Disease & Parasite Resistance Strong tick/ tick-borne disease resistance; lower mastitis incidence than HF crosses; vaccinate FMD, HS, BQ High resistance to ticks and tick fever; heat-tolerant; good fertility under stress Feed Utilisation Efficient converter of low-quality roughage, crop residues and grazing; low maintenance requirement Efficient converter of low-quality roughage, crop residues and grazing; low maintenance requirement Water-scarcity Tolerance High; tolerates intermittent watering High tolerance of water scarcity Genetic & Pedigree Framework Bos indicus (zebu); 2n=60, autosomes acrocentric, Y submetacentric; recognised/registered with ICAR-NBAGR; selection via progeny-testing / field-recording programmes; indigenous germplasm (conservation value high) Bos indicus (zebu); 2n=60, autosomes acrocentric, Y submetacentric; recognised/registered with ICAR-NBAGR; selection via progeny-testing / field-recording programmes; indigenous germplasm (conservation value high) Step 7 · Save the developed breed Save to “My developed breeds”"
+    },
+    "symptomSearch": {
+      "query": "fever diarrhea",
+      "top10": [
+        "01 CATTLE & BUFFALO · 100% MATCH Calf scours Diarrhea and dehydration.",
+        "02 PIG · 88% MATCH Classical swine fever Fever, purple skin, diarrhea and neuro.",
+        "03 HORSE · 88% MATCH Potomac horse fever Fever, diarrhea and laminitis.",
+        "04 CATTLE & BUFFALO · 63% MATCH Bovine ephemeral fever Sudden fever, stiffness, lameness and 3-day course.",
+        "05 CATTLE & BUFFALO · 63% MATCH Bovine viral diarrhea/mucosal disease Diarrhea, erosions, abortion and persistent infection.",
+        "06 CATTLE & BUFFALO · 63% MATCH Malignant catarrhal fever Fever, corneal opacity, nasal discharge and high mortality.",
+        "07 PIG · 63% MATCH African swine fever High fever, red skin, hemorrhages and sudden death.",
+        "08 PIG · 63% MATCH Swine dysentery Mucohemorrhagic diarrhea.",
+        "09 HORSE · 63% MATCH Foal diarrhea Watery diarrhea.",
+        "10 DOG · 50% MATCH Canine distemper Fever, oculonasal discharge, cough and vomiting and more."
+      ]
+    },
+    "simulator": {
+      "skipped": "Sim tab removed before the P2 baseline; omitted by user selection."
+    }
+  },
+  "note": "Captured from the current 8-tab app. The removed Sim case is intentionally skipped."
+}
